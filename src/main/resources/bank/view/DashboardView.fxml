@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="bank.view.DashboardView">
+    <padding><Insets top="24" right="24" bottom="24" left="24"/></padding>
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="12">
+            <padding><Insets bottom="16"/></padding>
+            <Label fx:id="welcomeLabel" text="Welcome" styleClass="title" HBox.hgrow="ALWAYS" maxWidth="Infinity"/>
+            <Button text="Logout" onAction="#onLogout" styleClass="secondary"/>
+        </HBox>
+    </top>
+    <center>
+        <VBox spacing="14" styleClass="card">
+            <Label text="Your Accounts" styleClass="heading"/>
+            <ListView fx:id="accountList" prefHeight="240"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <TextField fx:id="amountField" promptText="Amount (BWP)" HBox.hgrow="ALWAYS"/>
+                <Button text="Deposit" onAction="#onDeposit"/>
+                <Button text="Withdraw" onAction="#onWithdraw" styleClass="secondary"/>
+                <Button text="Pay Monthly Interest" onAction="#onPayInterest" styleClass="secondary"/>
+            </HBox>
+            <Label fx:id="statusLabel" styleClass="success"/>
+        </VBox>
+    </center>
+</BorderPane>

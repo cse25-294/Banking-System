@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="bank.view.LoginView">
+    <VBox spacing="14" maxWidth="380" styleClass="card">
+        <Label text="Banking System" styleClass="title"/>
+        <Label text="Sign in to your account" styleClass="subtitle"/>
+        <TextField fx:id="idField" promptText="Customer ID"/>
+        <PasswordField fx:id="passwordField" promptText="Password"/>
+        <Label fx:id="message" styleClass="error"/>
+        <Button text="Login" onAction="#onLogin" maxWidth="Infinity"/>
+        <Button text="Create Account" onAction="#onRegister" styleClass="secondary" maxWidth="Infinity"/>
+    </VBox>
+</StackPane>
